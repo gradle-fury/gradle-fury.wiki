@@ -42,7 +42,7 @@ It is required! This is your splash page for your project. Make a good first imp
 **Note:** if you're looking for gradle-fury's index.md page, you won't find it. Instead, we copy this readme.md to the right place and rename it.
 4. In your root `build.gradle` adding the following
 
-`apply from 'https://raw.githubusercontent.com/chrisdoyle/gradle-fury/master/gradle/site.gradle'`
+`apply from 'https://raw.githubusercontent.com/gradle-fury/gradle-fury/master/gradle/site.gradle'`
 
 5. Build your project normally. We suggest running all possible tasks that generate reports, such as `connectedCheck` or if you are you using the [Quality Plugin](Quality-Plugin) just call `build`.
 

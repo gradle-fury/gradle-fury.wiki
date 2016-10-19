@@ -22,7 +22,8 @@ And the **root** build.gradle has the following:
 
 `apply from: "${rootDir}/gradle/maven-support.gradle"`
 
-It's easy to get in copy and paste frenzy over this.
+It's easy to get in copy and paste frenzy over this.  Do **NOT** apply android-support to non-Android
+projects.
 
 
 ## Where did the cool ascii art come from?

@@ -4,26 +4,33 @@ The quality plugin automates and preconfigures a lot of the mundane details and 
 
 # What does it do?
 
-Generates reports from the following tools on Android AND Java projects
+Generates reports from the following tools on Android **AND** Java projects. 
 
  - PMD
  - Findbugs
  - JDepend
  - Checkstyle
+ - Gradle's Depedency Report
+ - [Dex-count](https://github.com/spyhunter99/dex-method-counts)
+ - [OWASP Dependency Check](https://jeremylong.github.io/DependencyCheck/dependency-check-gradle/)
+
+Why is the **AND** bold? The short version of the story is that most examples on the net either work
+only on android or only on java projects (or didn't work on all versions of gradle and the android
+plugin). So I wrote one. 
 
 # What's the best way to use it?
 
 We use only during a "ci" build because it tends to add some time to the builds. As such, we have a simple if statement in the root build file to toggle it on and off
 
 
-Runs findbugs, checkstyle, and pmd on all your projects (android and java).
+Runs findbugs, checkstyle, pmd, etc on all your projects (android and java).
 Based off the work [done here](https://github.com/MasonLiuChn/AndroidCodeQuality).
 
 To apply to your project, apply this file under 'allprojects' then copy the files from gradle-fury/config and place it in your project
 
 ```
 allprojects {
-        apply from 'https://raw.githubusercontent.com/chrisdoyle/gradle-fury/master/gradle/quality.gradle'
+        apply from 'https://raw.githubusercontent.com/gradle-fury/gradle-fury/master/gradle/quality.gradle'
   }
 ```
 
@@ -34,7 +41,7 @@ Since the checks can add a lot of time to your build, you probably want to make 
 ```
  allprojects {
      if (project.hasProperty('profile') && project.profile.split(',').contains("ci")) {
-        apply from 'https://raw.githubusercontent.com/chrisdoyle/gradle-fury/master/gradle/quality.gradle'     }
+        apply from 'https://raw.githubusercontent.com/gradle-fury/gradle-fury/master/gradle/quality.gradle'     }
   }
 ```
 

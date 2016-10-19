@@ -13,3 +13,14 @@ Later on, we added support for
 - War, Zip, distribution and more support (with pom's)
 - Skip publish setting
   
+# How do I apply it
+
+See the root `build.gradle`
+
+# What else does it need (dependencies)?
+
+gradle.properties, fill out all the pom details if publishing
+
+optional
+ - gpg
+ - encryption plugin so you can store your password with some degree of assurance
