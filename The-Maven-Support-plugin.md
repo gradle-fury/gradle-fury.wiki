@@ -31,8 +31,32 @@ Sorry for the boiler plate, copy and paste code. Maybe one day we'll find a way 
 
 # What else does it need (dependencies)?
 
-gradle.properties, fill out all the pom details if publishing
+`gradle.properties`, fill out all the pom details if publishing (both to maven local via the `install` task and  to nexus via the `publishArtifacts` task.
 
 optional
  - gpg
  - encryption plugin so you can store your password with some degree of assurance
+
+# What tasks and behavioral changes does the maven support plugin offer?
+
+## Tasks
+
+### `install`
+Publishes to maven local for all artifacts with variants/flavors and distZip artifacts
+
+### `publishArtifacts`
+Publishes to a remove nexus repo
+
+## Profiles
+
+### -Pprofile=javadoc
+
+Generates javadocs for all projects, android and java, with optionally uml graphics and with support for doc-html folders.
+
+###  -Pprofile=sources
+
+Generates source jars for all projects, android and java.
+
+### Modules with `application` or `distribution` plugins
+
+There's few special cases that we handle in order to generate valid pom files to be able to publish to both local maven and a remove maven repo. Long story short, if you used to run `distZip`, it's probably no longer necessary. Just run `gradlew install`
