@@ -10,6 +10,7 @@ Generates reports from the following tools on Android **AND** Java projects.
  - Findbugs
  - JDepend
  - Checkstyle
+ - Java NCSS
  - Gradle's Depedency Report
  - [Dex-count](https://github.com/spyhunter99/dex-method-counts)
  - [OWASP Dependency Check](https://jeremylong.github.io/DependencyCheck/dependency-check-gradle/)
