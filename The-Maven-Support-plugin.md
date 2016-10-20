@@ -15,7 +15,19 @@ Later on, we added support for
   
 # How do I apply it
 
-See the root `build.gradle`
+In your root `build.gradle`
+
+````
+allprojects  {
+    project.group = ( project.hasProperty('pom.groupId')
+            ? project.property('pom.groupId') : "" )
+    project.version =
+            ( project.hasProperty('pom.version') ? project.property('pom.version') : "1.0" )
+    apply from: 'https://raw.githubusercontent.com/gradle-fury/gradle-fury/master/gradle/maven-support.gradle'
+}
+````
+
+Sorry for the boiler plate, copy and paste code. Maybe one day we'll find a way to clean it up.
 
 # What else does it need (dependencies)?
 
