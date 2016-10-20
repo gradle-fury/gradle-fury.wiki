@@ -50,6 +50,10 @@ It is required! This is your splash page for your project. Make a good first imp
 
 `ext.buildWebsiteDir = rootDir.absolutePath + "/docs/"`
 
+## Dependencies
+
+The Site plugin only requires that you have a `gradle.properties` present and populated with the pom settings. These are used to generate a number of the pages, such as licenses, name, description, urls, issue trackers, etc
+
 ## Adding custom content
 
 Simply place any custom HTML, Markdown, Asciidoc or PDF docs in the `src/site` and they will be included in the site build and linked in the left hand side nav menu.
