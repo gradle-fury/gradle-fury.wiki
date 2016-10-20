@@ -17,17 +17,17 @@ Generates reports from the following tools on Android **AND** Java projects.
 
 Why is the **AND** bold? The short version of the story is that most examples on the net either work
 only on android or only on java projects (or didn't work on all versions of gradle and the android
-plugin). So I wrote one. 
+plugin). So after much pain, suffering, reflection, and sleepless nights, I wrote one. It is based off the work [done here](https://github.com/MasonLiuChn/AndroidCodeQuality).
 
 # What's the best way to use it?
 
-We use only during a "ci" build because it tends to add some time to the builds. As such, we have a simple if statement in the root build file to toggle it on and off
-
+We (gradle-fury) use only it during a "ci" build because it tends to add some time to the builds. As such, we have a simple if statement in the root build file to toggle it on and off
 
 Runs findbugs, checkstyle, pmd, etc on all your projects (android and java).
-Based off the work [done here](https://github.com/MasonLiuChn/AndroidCodeQuality).
 
-To apply to your project, apply this file under 'allprojects' then copy the files from gradle-fury/config and place it in your project
+To apply to your project, apply this file under 'allprojects'.
+
+Important, you will **need to copy the files** from gradle-fury/config and place it in your project
 
 ```
 allprojects {
