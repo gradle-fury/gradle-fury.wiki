@@ -1,5 +1,10 @@
 # The Bootstrap Paradox
 
+From the Doctor Who episode....
+> Imagine you have a time traveller who loves Beethoven and decides to travel back and meet his hero. However on arriving, he discovers Beethoven has not and will not write any of the music the time traveller loves so much. The time traveller, desperate, decides to copy out all of his favourite tunes for Beethoven. The plan is successful. Several centuries later, a certain time traveller is listening to his favourite composer, Beethoven, and decides to go meet the man himself… 
+
+The question is: who really wrote Beethoven’s Fifth Symphony?
+
 Well it's not really a paradox in this case, it's a helper file to get you up and running with gradle-fury by 
 - Asking you a bunch of questions that end up in the pom
 - Modifying your build files to have the correct includes for a minimal setup
