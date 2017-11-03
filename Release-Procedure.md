@@ -1,7 +1,7 @@
 # Release Procedure
 
 1. Complete all merges into develop for new features/bug fixes
-2. Switch to mastet, branch that into release/newversion
+2. Switch to master, branch that into release/newversion
 3. Merge develop into release/newversion
 4. Update versions at the following locations
   - gradle.properties
